@@ -94,3 +94,4 @@ DFN ran at ~4.1x realtime on this machine.
 - MP3 is 128 kbps CBR. WAV is uncompressed and larger.
 - Very long files may take a while to render offline and use more memory.
 - Next.js 14.2.5 has a known security vulnerability flagged by npm — consider upgrading to a patched 14.2.x release before production use.
+# fourier-1
